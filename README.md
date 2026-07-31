@@ -1,6 +1,6 @@
 # Hacktoberfest Meetup Kolkata 2025
 
-> Kolkata Hacktoberfest 2025 — 290+ participant flagship meetup, co-hosted by GDG on Campus JIS University.
+> Kolkata Hacktoberfest 2025 — ~270 participant flagship meetup, co-hosted by GDG on Campus JIS University.
 
 - **Date:** 2025-10-27
 - **Format:** In-person meetup
@@ -9,7 +9,7 @@
 
 ## About
 
-Kolkata's flagship Hacktoberfest meetup — 290+ participants, students through senior maintainers, gathered for hands-on contribution sprints, lightning talks, and community networking. Co-hosted by GDG on Campus JIS University.
+Kolkata's flagship Hacktoberfest meetup — ~270 participants, students through senior maintainers, gathered for hands-on contribution sprints, lightning talks, and community networking. Co-hosted by GDG on Campus JIS University.
 
 ## What's in this repo
 
