@@ -17,6 +17,10 @@ Kolkata's flagship Hacktoberfest meetup — ~270 participants, students through 
 - **[resources/](./resources)** — handouts, links, code samples shared during the session
 - **[photos/](./photos)** — event photos (or links to album)
 
+## Receipts
+
+This event is documented in the chapter’s [Technical Report 2022–26](https://github.com/dscjisu/technical-report)
+
 ## License
 
 Slides and content — CC-BY-4.0 unless otherwise noted by the speaker.
